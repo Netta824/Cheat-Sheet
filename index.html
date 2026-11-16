@@ -3,27 +3,13 @@
 		<head>
             <!--This is shown in the tab area of the webage-->
             <title>Cheat Sheet</title>
-            <style>
-                h1{
-                    text-align: center;
-                    background-color: darkgrey;
-                }
-                nav{
-                    background-color: #bed3fd;
-                    height: 50px;
-                    padding-top: 20px;
-                }
-                .container{
-                    display: flex;
-                    justify-content: space-around;
-
-                }
-            </style>
+            <link rel="stylesheet" href="style.css">
+            
         </head>
  		<body>
             <!--This is a comment This does not get seen on the webpage-->
             
-            <div style="text-align: center; font-size: 20px; word-spacing: 5px;">
+            <div class="navigation">
                 <h1>Table of contents</h1>
                 <nav>
                 <a href="#headings" >Headings</a>
@@ -39,18 +25,22 @@
                 <a href="#span">Span Tags</a>
                 <a href="#semantics">Semantic Elements</a>
                 <a href="#webforms">Web Forms</a>
+                <a href="#CSS">CSS</a>
                 </nav>
             </div>
-            <div>
+            <br>
+            <div class="border">
                 <h1>Starter Code: Type this into VS code</h1>
                 <h3>Here's the link: <a href="https://vscode.dev/" target="_blank">VS code</a></h3>
                 <img src="starterCode.png" width="100%">
             </div>
+            <br>
 
             <!--All of the Heading Tags-->
+            <div class="border">
              <h1 id="headings">Heading Tags</h1>
             
-            <div class="container" style="background-color: #FFDCDC;">
+            <div class="container">
         
             <div>
                 <h2>Code:</h2>
@@ -62,21 +52,22 @@
             <hr>
             </div>
             </div>
-     
+     </div>
+     <br>
 
             <!-- Paragraph Tags -->
+             <div class="border">
              <h1 id="paragraphs">Paragraph Tags</h1>
-                <div style="background-color: #FFF2EB">
+                <div>
                     <h2>Code:</h2>
                     <img src="pCode.png">
 
                     <h2>Outcome:</h2>
                     <img src="pOutcome.png" >
                 </div>
-             </div>
             <!--br tags-->
              <h1 id="paragraphs">br tag</h1>
-             <div  class="container" style="background-color: #FFF2EB">
+             <div  class="container">
                 <div>
                     <h2>Code: </h2>
                     <img src="brCode.png">
@@ -89,13 +80,14 @@
                 </div>
 
              </div>
-
+             </div>
             <hr>
             </div>
 
             <!--List Tags-->
+            <div class="border">
             <h1 id="lists">Lists</h1>
-            <div style="background-color: #FFE8CD;">
+            <div>
             <div>
                 <h2 style="text-align: center;">Ordered List</h2>
                 <div class="container">
@@ -121,11 +113,12 @@
                     <img src="ulOutcome.png">
                 </div>
             </div>
+            </div>
    
             </div>
-            <hr>
+            <br>
             <!--Image Tag-->
-            <div style="background-color: #FFD6BA;">
+            <div class="border">
             <h1 id="images">Image Tag</h1>
             <h3>How to download Image</h3>
             <ol>
@@ -147,10 +140,10 @@
                 </div>
             </div>
         </div>
-        <hr>
+        <br>
                 
             <!--Links-->
-            <div style="background-color: #FFDCDC;">
+            <div class="border">
             <h1 id="links">Links</h1>
             <div class="container">
                 <div>
@@ -183,11 +176,10 @@
 
                 </div>
             </div>
-
-            <hr>
             </div>
+            <br>
             <!--Tables-->
-            <div style="background-color: #FFF2EB;">
+            <div class="border">
             <h1 id="tables">Tables</h1>
             <div class="container">
                 <div>
@@ -239,10 +231,11 @@
 </div>
 </div>
     
-    <hr>
+            </div>
+    <br>
 
             <!--Style-->
-<div style="background-color: #FFE8CD;">
+<div class="border">
 <h1 id="style">Adding Style HTML</h1>
 
     <div>
@@ -290,9 +283,10 @@
         <img src="styleOutcome.png">
     </div>
 </div>
-<hr>
+</div>
+<br>
     <!--iFrame-->
-    <div style="background-color: #FFD6BA;">
+    <div class="border">
     <h1 id="iframe">iFrame: Adding Videos, Music, and Maps</h1>
 
     <h2>Adding a video</h2>
@@ -369,11 +363,11 @@
     </div>
     </div>
 
-<hr>
+<br>
 
     <!----------------------------DIV-------------------------->
         
-        <div style="background-color:#FFD6BA;">
+        <div class="border">
             <h1>Div Tags</h1>
             <div class="container">
                 <div>
@@ -389,8 +383,8 @@
         </div>
 
 
-        <hr>
-        <div style="background-color: #FFDCDC;">
+        <br>
+        <div class="border">
         <h1 id="span">Span Tags</h1>
        
         <div style="text-align: center;">
@@ -407,20 +401,22 @@
             
         </div>
        </div>
-       <hr>
+       <br>
 
        <!--Semantic Elements-->
-       <div style="background-color: #FFF2EB;">
+       <div class="border">
         <h1 id="semantics">Semantic Elements: Header, Nav, Main, Article, Footer</h1>
         <div class="container">
             <div><img src="semantic.png" width="700px" height="auto"></div>
             <div><img src="semanticCode.png"></div>
 
         </div>
+       </div>
+       <br>
         
         <!--Web Forms-->
     
-             <div style="background-color: #FFD6BA;">
+             <div class="border">
             <h1 id="webforms">Web Forms</h1>
             <div class="container">
                 <div>
@@ -502,9 +498,21 @@
             </div>
             
         </div>
-        
-    
-   
-        
+        <br>
+
+        <div class="border">
+            <h1 id="CSS">CSS Properties</h1>
+            <p>CSS Focuses on Styling the entire webpage Everything goes inside of the style tag (nested inside the head tag)</p>
+            <div class="container">
+                <div>
+                    <h2>Code:</h2>
+                    <img src="CSScode.png">
+                </div>
+                <div>
+                    <h2>Outcome: </h2>
+                    <img src="CSSoutcome.png" width="600px" height="auto">
+                </div>
+            </div>
+        </div>
 		</body>
 	</html>
