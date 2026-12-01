@@ -10,6 +10,9 @@ h1{
     background-color: #041E2F;
     font-family: 'Courier New', Courier, monospace;
 }
+h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
 a{
     color: #63DE54;   
 }
